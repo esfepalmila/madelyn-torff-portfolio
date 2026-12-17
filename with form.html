@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madelyn Torff — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Figma - Portfolio .css" />
+</head>
+<body>
+
+  <!-- HERO & NAVBAR -->
+  <header class="hero">
+    <div class="container">
+      <nav class="navbar">
+        <a href="#" class="brand">Madelyn Torff</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-grid" id="about">
+        <div class="hero-content">
+          <span class="role">UI/UX DESIGNER</span>
+          <h1>Hello, my name<br>is Madelyn Torff</h1>
+          <p class="hero-desc">
+            Short text with details about you, what you do or your professional career.
+            You can add more information on the about page.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Projects</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+          </div>
+        </div>
+          <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="image (1).png" alt="Madelyn Torff" />
+          </div>
+        </div>
+      </div>
+  </header>
+
+  <!-- PROJECTS SECTION -->
+  <main>
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">
+          Projects
+          <span class="title-underline"></span>
+        </h2>
+
+        <div class="projects-list">
+          <!-- Card 1: Text Left, Image Right -->
+          <article class="project-card">
+            <div class="project-info">
+              <h3>Project Name</h3>
+              <p>
+                I created this personal project in order to show how to create an interface
+                in Figma using a portfolio as an example.
+              </p>
+              <a href="#" class="btn btn-outline btn-sm">View Project</a>
+            </div>
+            <div class="project-media">
+              <img src="yogo.png" alt="Project 1" />
+            </div>
+          </article>
+
+          <!-- Card 2: Image Left, Text Right -->
+          <article class="project-card reverse">
+            <div class="project-info">
+              <h3>Project Name</h3>
+              <p>
+                What was your role, your deliverables, if the project was personal, freelancing.
+              </p>
+              <a href="#" class="btn btn-outline btn-sm">View Project</a>
+            </div>
+            <div class="project-media">
+              <img src="marker.png" alt="Project 2" />
+            </div>
+          </article>
+
+          <!-- Card 3: Text Left, Image Right -->
+          <article class="project-card">
+            <div class="project-info">
+              <h3>Project Name</h3>
+              <p>
+                You can also add in this description the type of the project, if it was for web, mobile, electron.
+              </p>
+              <a href="#" class="btn btn-outline btn-sm">View Project</a>
+            </div>
+            <div class="project-media">
+              <img src="phone.png" alt="Project 3" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FORM SECTION -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">
+          Projects
+          <span class="title-underline"></span>
+        </h2>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="social-links" aria-label="Social media links">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+          </svg>
+        </a>
+        <a href="mailto:hello@example.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m0 4-8 5-8-5V6l8 5 8-5v2Z"/>
+          </svg>
+        </a>
+      </div>
+      <p class="copyright">Madelyn Torff 2021</p>
+    </div>
+
+    ​<!-- Aşağıdakı sarı dalğalı forma -->
+<svg class="footer-wave" viewBox="0 0 1440 260" preserveAspectRatio="none" fill="none" xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" aria-hidden="true">
+  <path d="M0 150C170 55 370 65 560 125C730 175 910 155 1100 75C1230 20 1350 5 1440 15V260H0V150Z" fill="#FDB813"/>
+</svg>
+  </footer>
+
+</body>
+</html>
